@@ -16,11 +16,11 @@ Ludens is for people aged 13 and over. We do not knowingly collect information f
 
 ## 2. What we collect
 
-**Account details.** Your name, email address and password (stored only in hashed form, never as plain text). You can optionally add a school and a profile photo.
+**Account details.** Your name, email address and password (stored only in hashed form, never as plain text). You can optionally add an institution and a profile photo.
 
 **Study activity you log.** The subject, duration, mood, notes, what you learned, the time of the session, an optional photo, an optional study spot or location label, and an optional song you attach (title, artist, genre and album artwork).
 
-**Plans and groups.** Planned sessions, groups you create or join, and group goals and progress.
+**Plans and groups.** Planned sessions, societies you create or join, and society goals and progress.
 
 **Live status.** If you start a live session, the subject and your study spot or location label are shown to your followers until you stop it.
 
@@ -64,7 +64,7 @@ Your data is stored in South Asia and may be processed outside the country you l
 
 We keep your information while your account exists. You can delete your account at any time in Settings → Delete account. This permanently deletes your profile, sessions, comments, likes, follows, planned sessions, group memberships, groups you created, and your uploaded photos.
 
-If you have been reported by another user, we may keep a minimal record of the report (its type, date and your user ID number) to prevent repeat abuse.
+If you have been reported by another user, we may keep a minimal record of the report (its type, date and your user ID number) to prevent repeat abuse and begin an investigation if necessary.
 
 ## 7. Safety and reporting
 
