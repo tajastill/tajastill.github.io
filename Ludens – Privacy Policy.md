@@ -14,6 +14,8 @@ Ludens (“we”, “us”) is operated by Taj Astill in Sydney, Australia. You 
 
 Ludens is for people aged 13 and over. We do not knowingly collect information from anyone under 13. If we learn that we have, we will delete the account and its data.
 
+We define Ludens as a social media application. Therefore, the application may not be used by those under 16 in Australia.
+
 ## 2. What we collect
 
 **Account details.** Your name, email address and password (stored only in hashed form, never as plain text). You can optionally add an institution and a profile photo.
