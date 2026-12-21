@@ -38,7 +38,7 @@ You must not use Ludens to:
 
 ## 5. Reporting, blocking and moderation
 
-You can report sessions, comments and users in the app, and block people you do not want to interact with. We review reports and may remove content, suspend or delete accounts, or take other action if these Terms are broken. We may act without notice when needed to keep people safe. You can contact us at \[SUPPORT EMAIL\] if you think we have made a mistake.
+You can report sessions, comments and users in the app, and block people you do not want to interact with. We review reports and may remove content, suspend or delete accounts, or take other action if these Terms are broken. We may act without notice when needed to keep people safe. You can contact us at ludens.support@gmail.com if you think we have made a mistake.
 
 ## 6. Location and safety
 
@@ -70,4 +70,4 @@ These Terms are governed by the laws of New South Wales, Australia, and the cour
 
 ## 13. Contact
 
-Questions: \[SUPPORT EMAIL\]
+Questions: ludens.support@gmail.com
