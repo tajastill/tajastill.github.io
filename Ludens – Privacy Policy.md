@@ -8,7 +8,7 @@ permalink: /privacy/
 
 Last updated: 22/10/2026
 
-Ludens (“we”, “us”) is operated by Taj Astill in Sydney, Australia. You can contact us at \[SUPPORT EMAIL\]. This policy explains what we collect, why we collect it, who can see it, and the choices you have.
+Ludens (“we”, “us”) is operated by Taj Astill in Sydney, Australia. You can contact us at ludens.support@gmail.com. This policy explains what we collect, why we collect it, who can see it, and the choices you have.
 
 ## 1. Who can use Ludens
 
